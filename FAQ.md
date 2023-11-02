@@ -2,8 +2,13 @@
 ## The docker desktop does not install
 ## The communication with docker desktop fails
 ## The DELiVR pipeline gives an error after pressing start
+This can happen for a multitude of reasons:
+* The docker installation does not give the current user the necessary rights to start the docker: Please contact your administrator in this case.
+* Paths are not found: Please ensure that the paths are correct.
+* Invalid parameter values in the config file: Please ensure that all parameters are in the valid range.    
 ## The Atlas alignment fails
 ## Plugin/Docker returns Runtime error
+This is typically caused by an incorrect docker installation. Please reinstall the docker image.
 ## Plugin/Docker returns Maps error
 
 # Best practices
